@@ -175,112 +175,38 @@ My goal is to transform what I learn into practical projects and industry-ready 
 
 ---
 
-# 🚀 PROJECT PORTFOLIO
 
-## 📊 01 — SALES ANALYTICS & FORECASTING
+## 🚀 Featured Projects
 
-🔗 **Repository:** https://github.com/abhinayakuchi-source/sales-analytics-and-forecasting
+### 1. Blinkit Sales Analytics Dashboard
+- **Technologies:** Power BI, DAX, Power Query, Excel
+- Developed an interactive dashboard to analyze grocery sales, product categories, and outlet performance.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
 
-A data analytics project focused on understanding sales performance, identifying trends, generating business insights, and exploring forecasting techniques.
+### 2. Student Performance Analysis Dashboard
+- **Technologies:** Power BI, Data Analytics, Data Visualization
+- Created an interactive dashboard to analyze student performance and academic insights.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/student-performance-PowerBI)
 
-### Focus Areas
-- Data Cleaning
-- Exploratory Data Analysis
-- Sales Performance Analysis
-- Trend Analysis
-- Data Visualization
-- Business Insights
-- Forecasting
+### 3. CarbonTrack – Personal Carbon Footprint Tracker
+- **Technologies:** Cloud Computing, MongoDB, Web Technologies
+- Developed a cloud-based application to track personal carbon emissions and provide eco-friendly recommendations.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker)
 
-**Technologies:** `Python` `Pandas` `Data Analysis` `Visualization` `Forecasting`
+### 4. FinTrack – Personal Finance Tracker
+- **Technologies:** HTML5,CSS3,Javascript(ES6+),Exchange Rate API
+- A personal finance tracking project designed to help users manage and monitor their finances.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker)
 
----
+### 5. Smart Waste Classification
+- **Technologies:** Python, MobileNet, Deep Learning
+- Developed an image classification model to identify waste categories and support smart waste management.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/smart-waste-classifier)
 
-## 🌱 02 — PLANTGUARD AI
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/PlantGuard-AI
-
-An AI-powered plant disease detection project using Deep Learning and image classification techniques.
-
-### Highlights
-- Plant Disease Detection
-- Image Classification
-- Deep Learning
-- Computer Vision
-- Model Prediction
-- Model Evaluation
-
-**Technologies:** `Python` `TensorFlow` `Keras` `CNN` `Computer Vision`
-
----
-
-## ⛽ 03 — GAS BILL REMINDER
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/Gas-Bill-Remainder
-
-A full-stack application designed to manage gas bills and automate reminders for upcoming payments.
-
-### Features
-- User Registration & Login
-- Bill Management
-- Due-Date Tracking
-- Automated Reminders
-- Email Notifications
-- SMS Integration
-- MongoDB Database
-
-**Technologies:** `Node.js` `Express.js` `MongoDB` `Mongoose` `Cron` `Nodemailer`
-
----
-
-## 🚨 04 — DISASTER RELIEF VOLUNTEER PORTAL
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/Disaster-Relief-Volunteer-Portal-cc
-
-A web-based platform designed to connect disaster victims, volunteers, NGOs, and administrators.
-
-### Features
-- Volunteer Management
-- Disaster Assistance
-- NGO Coordination
-- Authentication
-- Firebase Integration
-
-**Technologies:** `HTML` `CSS` `Flask` `Firebase`
-
----
-
-## 🐍 05 — SNAKE GAME PROJECT
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/Snake-Game-Project
-
-An interactive Snake Game project developed to demonstrate programming logic, game mechanics, and user interaction.
-
-**Technologies:** `Python` `Game Logic` `Application Development`
-
----
-
-## 🎓 06 — STUDENT MANAGEMENT SYSTEM
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/Student-Management-System
-
-A student management application designed to manage student information and demonstrate CRUD and database management concepts.
-
-### Focus Areas
-- Student Records
-- CRUD Operations
-- Database Management
-- Application Development
-
----
-
-## 🧮 07 — SIMPLE CALCULATOR
-
-🔗 **Repository:** https://github.com/abhinayakuchi-source/SimpleCalculator
-
-A simple calculator application implementing arithmetic operations and interactive user input.
-
-**Focus:** `Programming Fundamentals` `Logic Building` `Application Development`
+### 6. PlaceTrack – Student Placement Dashboard
+- **Technologies:** Html,CSS,Javascript
+- A placement tracking dashboard designed to organize and monitor student placement activities.
+- **Repository:** [View Project](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard)
 
 ---
 
@@ -290,7 +216,6 @@ A simple calculator application implementing arithmetic operations and interacti
 |---|---|---|
 | 🌱 PlantGuard AI | Deep Learning | **99.83% prediction confidence** on a test image |
 | ♻️ Smart Waste Classification | Deep Learning | **88% validation accuracy** |
-| 📊 Sales Analytics & Forecasting | Data Analytics | Forecasting Project |
 | 🚨 Disaster Relief Portal | Web Development | Full Application |
 | ⛽ Gas Bill Reminder | Full Stack | Full Application |
 | 🎓 Student Management System | Application | CRUD / Database Project |
@@ -345,7 +270,7 @@ Focused on practical experience with data cleaning, preparation, analysis, and v
 
 ### 💻 INTERNPE
 
-Internship experience focused on strengthening practical technical and project development skills.
+Internship for python programming language experience focused on strengthening practical technical and project development skills.
 
 ### 🚀 SYNTECXHUB
 
@@ -446,17 +371,17 @@ My objective is to turn the knowledge I gain into **measurable skills, real-worl
 
 ---
 
-# 📌 ALL PROJECTS
 
-| # | Project | Repository |
-|---|---|---|
-| 01 | 📊 Sales Analytics & Forecasting | [View Repository](https://github.com/abhinayakuchi-source/sales-analytics-and-forecasting) |
-| 02 | 🧮 Simple Calculator | [View Repository](https://github.com/abhinayakuchi-source/SimpleCalculator) |
-| 03 | 🐍 Snake Game | [View Repository](https://github.com/abhinayakuchi-source/Snake-Game-Project) |
-| 04 | 🎓 Student Management System | [View Repository](https://github.com/abhinayakuchi-source/Student-Management-System) |
-| 05 | 🚨 Disaster Relief Volunteer Portal | [View Repository](https://github.com/abhinayakuchi-source/Disaster-Relief-Volunteer-Portal-cc) |
-| 06 | ⛽ Gas Bill Reminder | [View Repository](https://github.com/abhinayakuchi-source/Gas-Bill-Remainder) |
-| 07 | 🌱 PlantGuard AI | [View Repository](https://github.com/abhinayakuchi-source/PlantGuard-AI) |
+## 📊 Project Portfolio
+
+| Project Name | Project Repository |
+|---|---|
+| Blinkit Sales Analytics Dashboard | [View Repo](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI) |
+| Student Performance Analysis Dashboard | [View Repo](https://github.com/abhinayakuchi-source/student-performance-PowerBI) |
+| CarbonTrack – Personal Carbon Footprint Tracker | [View Repo](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) |
+| FinTrack – Personal Finance Tracker | [View Repo](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) |
+| Smart Waste Classification | [View Repo](https://github.com/abhinayakuchi-source/smart-waste-classifier) |
+| PlaceTrack – Student Placement Dashboard | [View Repo](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) |
 
 ---
 
