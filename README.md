@@ -76,18 +76,6 @@ I expanded my programming knowledge with Java and strengthened my understanding 
 
 My current journey focuses on applying programming and analytical skills to Artificial Intelligence, Machine Learning, Data Analytics, Deep Learning, and real-world applications.
 
-### Current Focus Areas
-- Advanced Data Analytics
-- SQL & Database Management
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Generative AI
-- Data Visualization
-- Business Intelligence
-- AI Application Development
-- Cloud & Deployment
-- Real-World Project Development
 
 **Milestone:** Moving from learning individual technologies toward building integrated and practical solutions.
 
@@ -103,6 +91,55 @@ My current journey focuses on applying programming and analytical skills to Arti
 
 ---
 
+### ✅ Learned & Practised
+- Python, Java, JavaScript
+- HTML, CSS, Bootstrap
+- React Fundamentals
+- Node.js & Express.js
+- MongoDB & Mongoose
+- SQL Fundamentals
+- Power BI & Microsoft Excel
+- Pandas & NumPy
+- Matplotlib & Plotly
+- Machine Learning Fundamentals
+- Deep Learning Fundamentals
+- Git & GitHub
+- Postman API Testing
+- Oracle Cloud Fundamentals
+
+### 🚀 Currently Learning
+- Advanced SQL (CTEs, Window Functions)
+- Advanced Power BI & DAX
+- PostgreSQL
+- Python for Data Analytics
+- Exploratory Data Analysis (EDA)
+- Statistics for Data Science
+- Backend API Development
+- REST API Documentation
+- Data Modelling & ETL Pipelines
+
+### 🎯 Future Learning Goals
+- Tableau
+- Apache Spark & PySpark
+- Apache Airflow
+- AWS & Azure
+- Advanced Machine Learning
+- PyTorch
+- Generative AI & LLMs
+- RAG & LangChain
+- AI Agents
+- Docker & FastAPI
+- Snowflake & BigQuery
+
+### 💡 My Career Goals
+- Become a skilled Data Analyst.
+- Develop expertise in Data Science and AI.
+- Build real-world industry-oriented projects.
+- Gain practical experience through internships.
+- Continuously improve my technical and problem-solving skills.
+
+---
+
 ### 💡 My Approach
 
 **Learn → Practice → Build → Analyze → Improve → Deploy**
@@ -111,70 +148,76 @@ My goal is to transform what I learn into practical projects and industry-ready 
 
 ---
 
-# 🧰 TECHNICAL SKILLS
 
-## 💻 PROGRAMMING LANGUAGES
+# 🛠️ Technologies & Tools
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 🤖 AI & MACHINE LEARNING
+### 🌐 Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
+### ⚙️ Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-**Areas:**  
-`Machine Learning` `Deep Learning` `Computer Vision` `Classification` `Regression` `Predictive Modeling` `Data Preprocessing` `Model Evaluation`
+### 🗄️ Databases & Data Storage
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
 
-## 📊 DATA ANALYTICS & VISUALIZATION
+### 📊 Data Analytics & Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-</p>
+### 🤖 AI, Machine Learning & Deep Learning
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Areas:**  
-`Data Cleaning` `EDA` `Data Visualization` `Statistical Analysis` `Business Analytics` `Dashboard Development`
+### ☁️ Cloud & Deployment
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
-## 🌐 WEB & APPLICATION DEVELOPMENT
+### 🔧 Development Tools & IDEs
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
+### 🎨 Design & Productivity Tools
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 
-## 🗄️ DATABASES
-
-<p>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-</p>
-
-## 🔧 TOOLS & PLATFORMS
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
+### 📦 Configuration & Package Management
+![dotenv](https://img.shields.io/badge/dotenv-ECD53F?style=for-the-badge&logo=dotenv&logoColor=black)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
 ---
-
 
 ## 🚀 Featured Projects
 
@@ -210,20 +253,28 @@ My goal is to transform what I learn into practical projects and industry-ready 
 
 ---
 
-# 📊 PROJECT PERFORMANCE
+# 📊 PROJECT OVERVIEW
 
-| Project | Category | Result |
+| Project | Domain | Overview |
 |---|---|---|
-| 🌱 PlantGuard AI | Deep Learning | **99.83% prediction confidence** on a test image |
-| ♻️ Smart Waste Classification | Deep Learning | **88% validation accuracy** |
-| 🚨 Disaster Relief Portal | Web Development | Full Application |
-| ⛽ Gas Bill Reminder | Full Stack | Full Application |
-| 🎓 Student Management System | Application | CRUD / Database Project |
-| 🐍 Snake Game | Application | Interactive Game |
-| 🧮 Simple Calculator | Application | Utility Application |
+| 🌱 PlantGuard AI | Artificial Intelligence & Deep Learning | An image classification system designed to identify tomato plant diseases using deep learning techniques and support early disease detection. |
+| ♻️ Smart Waste Classification | Artificial Intelligence & Computer Vision | A waste classification system using MobileNet to classify waste images into six categories, promoting smarter waste segregation. |
+| 🛒 Blinkit Sales Analytics | Data Analytics & Business Intelligence | An interactive Power BI dashboard that analyzes retail sales, product performance, outlet performance and business trends to generate actionable insights. |
+| 🎓 Student Performance Dashboard | Data Analytics & Business Intelligence | A Power BI dashboard designed to analyze student academic performance, subject-wise results and performance patterns to support data-driven decisions. |
+| 💰 FinTrack – Personal Finance Tracker | Web Development & FinTech | A personal finance management application that helps users track income, expenses, transactions, spending categories and financial summaries with interactive visualizations. |
+| 🌍 Personal Carbon Footprint Tracker | Cloud Computing & Sustainability | A cloud-based application that calculates personal carbon emissions from transportation, electricity, fuel and lifestyle activities while providing historical analytics and sustainability recommendations. |
+| 🚨 Disaster Relief Portal | Web Development | A web-based platform designed to support disaster relief activities through organized information and resource management. |
+| ⛽ Gas Bill Reminder | Full Stack Development | An application designed to manage gas bill reminders and help users track payment schedules. |
+| 🎓 Student Management System | Database Management & Application Development | A system for managing student information through CRUD operations and database interactions. |
+| 🐍 Snake Game | Game Development | An interactive game involving player movement, collision detection and score tracking. |
+| 🧮 Simple Calculator | Application Development | A utility application that performs basic arithmetic operations through an interactive user interface. |
 
-> **Note:** The 99.83% value for PlantGuard AI represents prediction confidence for a test image, not overall model accuracy.
+### 📈 Machine Learning Model Performance
 
+- **PlantGuard AI:** 99.83% prediction confidence on a test image.
+- **Smart Waste Classification:** 87.52% validation accuracy across six waste categories.
+
+> Note: PlantGuard AI's prediction confidence is not the same as overall model accuracy.
 ---
 
 # 🧠 AREAS OF EXPERTISE
@@ -242,47 +293,35 @@ My goal is to transform what I learn into practical projects and industry-ready 
 
 ---
 
-# 📚 CURRENTLY LEARNING
-
-My current focus is on strengthening the technical skills required to build reliable, useful, and data-driven applications.
-
-### 2026 Focus
-
-- 📊 Advanced Data Analytics
-- 🗄️ Advanced SQL
-- 🤖 Machine Learning
-- 🧠 Deep Learning
-- 👁️ Computer Vision
-- ✨ Generative AI
-- 📈 Data Visualization
-- 💼 Business Intelligence
-- 🌐 AI Application Development
-- ☁️ Cloud & Deployment
-
----
-
 # 💼 INTERNSHIPS & PROFESSIONAL DEVELOPMENT
 
-### 💼 THIRANEX
+### 📊 THIRANEX
 **Data Cleaning & Visualization Internship**
 
-Focused on practical experience with data cleaning, preparation, analysis, and visualization.
+- Gained practical experience in data cleaning, preprocessing and data preparation.
+- Developed an understanding of data analysis and visualization techniques.
+- Improved my ability to identify data inconsistencies and transform raw data into meaningful insights.
 
-### 💻 INTERNPE
+### 🐍 INTERNPE
+**Python Programming Internship**
 
-Internship for python programming language experience focused on strengthening practical technical and project development skills.
+- Strengthened Python programming fundamentals through practical exercises.
+- Improved problem-solving and logical thinking skills.
+- Gained hands-on experience in developing Python-based programs and projects.
 
 ### 🚀 SYNTECXHUB
+**Technical Internship**
 
-Internship experience focused on developing technical and software development skills.
-
+- Enhanced technical knowledge through practical learning activities.
+- Improved programming, analytical thinking and problem-solving abilities.
+- Gained exposure to software development practices and real-world technical applications.
 ---
 
 # 🏆 CERTIFICATIONS & LEARNING
 
 | Certification / Course | Area |
 |---|---|
-| 🏅 NPTEL | Python for Data Science |
+| 🏅 NPTEL | Python for Data Science,Developing softskills and employibility,Introduction to IoT |
 | 🤖 IBM | Artificial Intelligence |
 | 🐍 Infosys Springboard | Python |
 | ✨ Generative AI | Generative AI |
@@ -359,14 +398,6 @@ My objective is to turn the knowledge I gain into **measurable skills, real-worl
 
 <p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=abhinayakuchi-source&theme=tokyonight&hide_border=true" width="80%" />
-</p>
-
----
-
-# 📈 CONTRIBUTION ACTIVITY
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhinayakuchi-source&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 ---
