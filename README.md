@@ -1,83 +1,95 @@
 # 👋 Hi, I'm Abhinaya Kuchi
 
-### 🎓 B.Tech Artificial Intelligence & Data Science
+### 🎓 B.Tech in Artificial Intelligence & Data Science
 ### 📊 Aspiring Data Analyst | 🤖 AI & Machine Learning Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&center=true&vCenter=true&width=800&lines=Data+Analytics+%7C+Machine+Learning+%7C+Artificial+Intelligence;Building+Data-Driven+%26+AI-Powered+Solutions;Learning+%7C+Building+%7C+Improving+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Data+Analytics+%7C+Machine+Learning+%7C+Artificial+Intelligence;Building+Data-Driven+%26+AI-Powered+Solutions;Learning+%7C+Building+%7C+Improving+Every+Day" alt="Data Analytics, Machine Learning and Artificial Intelligence" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/abhinayakuchi-source">
-    <img src="https://img.shields.io/badge/GitHub-Abhinaya%20Kuchi-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/LinkedIn-Abhinaya%20Kuchi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <a href="https://abhinayakuchi-portfolio.netlify.app/"><img src="https://img.shields.io/badge/View_My_Portfolio-007C78?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="View my portfolio on Netlify" /></a>
+  <a href="https://github.com/abhinayakuchi-source"><img src="https://img.shields.io/badge/GitHub-Abhinaya%20Kuchi-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Abhinaya Kuchi on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337"><img src="https://img.shields.io/badge/LinkedIn-Abhinaya%20Kuchi-0A66C2?style=for-the-badge" alt="Abhinaya Kuchi on LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <a href="https://abhinayakuchi-portfolio.netlify.app/#projects">Explore my projects</a> ·
+  <a href="https://abhinayakuchi-portfolio.netlify.app/#lab">Try my Analytics Lab</a> ·
+  <a href="https://abhinayakuchi-portfolio.netlify.app/#blog">Read my technical blog</a>
 </p>
 
 ---
 
 # 👩‍💻 ABOUT ME
 
-I'm a **B.Tech Artificial Intelligence and Data Science student** interested in using programming, data, and artificial intelligence to solve practical problems.
+I'm a **third-year B.Tech student in Artificial Intelligence and Data Science** at **Prathyusha Engineering College**. I'm looking for an internship in **data analytics or data science**.
 
-- 🎓 B.Tech Artificial Intelligence & Data Science Student
-- 📊 Aspiring Data Analyst
-- 🤖 Artificial Intelligence & Machine Learning Enthusiast
-- 🧠 Exploring Deep Learning and Computer Vision
-- 📈 Interested in Data Visualization and Business Intelligence
-- 💻 Passionate about Python and application development
-- 🚀 Building practical and real-world projects
-- 🌱 Continuously learning and improving technical skills
+I like starting with a question. When I compared sales across Blinkit outlets, I wanted to know whether higher sales came from selling more items or from a higher average sale per item. I used Power Query and DAX to investigate both.
 
+- 🎓 Studying Artificial Intelligence & Data Science, graduating in 2028
+- 📊 Building interactive dashboards with Power BI and Excel
+- 🐍 Cleaning and exploring data with Python, pandas and SQL
+- 🤖 Learning how to train and evaluate machine learning models
+- 🧠 Exploring deep learning and computer vision through image classification
+- 📈 Interested in data visualization and business intelligence
+- 💻 Developing web applications with React, Node.js and MongoDB
+- 🌱 Sharing project walkthroughs and lessons on my [technical blog](https://abhinayakuchi-portfolio.netlify.app/#blog)
+
+---
 
 # 🧭 MY LEARNING JOURNEY
 
-My learning journey has evolved from programming fundamentals to Data Science, Artificial Intelligence, Machine Learning, and practical application development.
-
-I believe in learning concepts, applying them through projects, and continuously improving through hands-on experience.
+I started with Python, learned object-oriented programming in Java and now use both programming and data analysis in my projects.
 
 ## 🐍 2024 — PYTHON
 
-I began my programming journey with Python and developed a strong foundation in programming and problem-solving.
+I began by writing small Python programs and then started exploring how to work with data.
 
 ### Focus Areas
-- Python Programming
-- Programming Fundamentals
-- Problem Solving
-- Data Structures & Algorithms
-- NumPy
-- Pandas
-- Data Analysis Fundamentals
 
-**Milestone:** Built my programming foundation and started exploring data-driven problem solving.
+- Python programming fundamentals
+- Problem solving
+- Data structures and algorithms
+- NumPy
+- pandas
+- Data analysis fundamentals
+
+**Milestone** — I learned to break problems into steps and use Python to work with tables of data.
 
 ---
 
 ## ☕ 2025 — JAVA
 
-I expanded my programming knowledge with Java and strengthened my understanding of object-oriented programming and software development concepts.
+I used Java to practice organizing application logic into classes and methods.
 
 ### Focus Areas
-- Java Programming
-- Object-Oriented Programming
-- Classes & Objects
+
+- Java programming
+- Object-oriented programming
+- Classes and objects
 - Inheritance
 - Polymorphism
-- Exception Handling
-- Application Development
+- Exception handling
+- Application development
 
-**Milestone:** Strengthened my programming concepts and understanding of structured software development.
+**Milestone** — I learned to organize related data and behavior in classes and handle errors in my programs.
 
 ---
 
 ## 🤖 2026 — AI, DATA SCIENCE & REAL-WORLD PROJECTS
 
-My current journey focuses on applying programming and analytical skills to Artificial Intelligence, Machine Learning, Data Analytics, Deep Learning, and real-world applications.
+I now work on projects that connect databases, analytical tools and user interfaces.
 
+### Focus Areas
 
-**Milestone:** Moving from learning individual technologies toward building integrated and practical solutions.
+- Data preparation with Python and SQL
+- Power BI dashboards, Power Query and DAX
+- Machine learning, deep learning and computer vision
+- React applications, REST APIs and MongoDB
+- Application deployment and API documentation
+
+**Milestone** — I connected MongoDB records to a Power BI dashboard using Python and built MediTrack as my She Builds capstone.
 
 ---
 
@@ -85,58 +97,61 @@ My current journey focuses on applying programming and analytical skills to Arti
 
 | Year | Primary Focus | Key Areas |
 |---|---|---|
-| 🐍 **2024** | Python | Programming, Problem Solving, NumPy, Pandas, Data Analysis |
-| ☕ **2025** | Java | OOP, Programming Concepts, Application Development |
-| 🤖 **2026** | AI & Data Science | Analytics, SQL, ML, Deep Learning, GenAI, Applications |
+| 🐍 **2024** | Python | Programming, problem solving, NumPy, pandas, data analysis |
+| ☕ **2025** | Java | Object-oriented programming, exception handling, application development |
+| 🤖 **2026** | AI & Data Science | Analytics, SQL, machine learning, deep learning, generative AI, web applications |
 
 ---
 
 ### ✅ Learned & Practised
-- Python, Java, JavaScript
-- HTML, CSS, Bootstrap
-- React Fundamentals
-- Node.js & Express.js
-- MongoDB & Mongoose
-- SQL Fundamentals
-- Power BI & Microsoft Excel
-- Pandas & NumPy
-- Matplotlib & Plotly
-- Machine Learning Fundamentals
-- Deep Learning Fundamentals
-- Git & GitHub
-- Postman API Testing
-- Oracle Cloud Fundamentals
+
+- Python, Java and JavaScript
+- HTML, CSS and Bootstrap
+- React fundamentals
+- Node.js and Express.js
+- MongoDB, Mongoose and PyMongo
+- SQL fundamentals
+- Power BI, Power Query, DAX and Microsoft Excel
+- pandas and NumPy
+- Matplotlib, Plotly and Chart.js
+- Machine learning and deep learning fundamentals
+- Git and GitHub
+- API testing with Postman and documentation with Swagger
+- Oracle Cloud fundamentals
 
 ### 🚀 Currently Learning
-- Advanced SQL (CTEs, Window Functions)
-- Advanced Power BI & DAX
-- PostgreSQL
-- Python for Data Analytics
-- Exploratory Data Analysis (EDA)
-- Statistics for Data Science
-- Backend API Development
-- REST API Documentation
-- Data Modelling & ETL Pipelines
+
+- Advanced SQL, including CTEs and window functions
+- Advanced Power BI and DAX
+- PostgreSQL and relational data modeling
+- Python for data analytics
+- Exploratory data analysis (EDA)
+- Statistics for data science
+- Backend API development
+- REST API documentation
+- ETL pipelines
 
 ### 🎯 Future Learning Goals
+
 - Tableau
-- Apache Spark & PySpark
+- Apache Spark and PySpark
 - Apache Airflow
-- AWS & Azure
-- Advanced Machine Learning
+- AWS and Azure
+- Advanced machine learning
 - PyTorch
-- Generative AI & LLMs
-- RAG & LangChain
-- AI Agents
-- Docker & FastAPI
-- Snowflake & BigQuery
+- Generative AI and large language models
+- Retrieval-augmented generation (RAG) and LangChain
+- AI agents
+- Docker and FastAPI
+- Snowflake and BigQuery
 
 ### 💡 My Career Goals
-- Become a skilled Data Analyst.
-- Develop expertise in Data Science and AI.
-- Build real-world industry-oriented projects.
-- Gain practical experience through internships.
-- Continuously improve my technical and problem-solving skills.
+
+- Become a data analyst who can explain findings clearly to business teams.
+- Develop deeper skills in data science and AI.
+- Build projects around practical questions and document how I answered them.
+- Gain experience through internships.
+- Improve my programming and problem-solving skills.
 
 ---
 
@@ -144,100 +159,153 @@ My current journey focuses on applying programming and analytical skills to Arti
 
 **Learn → Practice → Build → Analyze → Improve → Deploy**
 
-My goal is to transform what I learn into practical projects and industry-ready skills.
+I use each project to practice a specific skill, check my results and share what I learned.
 
 ---
-
 
 # 🛠️ Technologies & Tools
 
 ### 💻 Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### 🌐 Frontend Development
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
 ### ⚙️ Backend Development
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 ### 🗄️ Databases & Data Storage
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-287C42?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![PyMongo](https://img.shields.io/badge/PyMongo-126C40?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 📊 Data Analytics & Visualization
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query-17693F?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-264A74?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-A72B50?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
 ### 🤖 AI, Machine Learning & Deep Learning
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=black)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=black)
 
 ### ☁️ Cloud & Deployment
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-C74634?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Netlify](https://img.shields.io/badge/Netlify-007C78?style=for-the-badge&logo=netlify&logoColor=white)
+![Render](https://img.shields.io/badge/Render-17191C?style=for-the-badge&logo=render&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 
 ### 🔧 Development Tools & IDEs
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-D53F25?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-D04416?style=for-the-badge&logo=postman&logoColor=white)
 ![pgAdmin](https://img.shields.io/badge/pgAdmin-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 🎨 Design & Productivity Tools
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+
+![Canva](https://img.shields.io/badge/Canva-007C88?style=for-the-badge)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge)
 
 ---
+
 ## 🚀 Featured Projects
 
-### 1. Blinkit Sales Analytics Dashboard
-- **Technologies:** Power BI, DAX, Power Query, Excel
-- Developed an interactive dashboard to analyze grocery sales, product categories, and outlet performance.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
+### 1. Real-Time Retail & E-Commerce Intelligence Platform (In Progress)
 
-### 2. Student Performance Analysis Dashboard
-- **Technologies:** Power BI, Data Analytics, Data Visualization
-- Created an interactive dashboard to analyze student performance and academic insights.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/student-performance-PowerBI)
+- **Technologies** — Python, PostgreSQL, SQL, Power BI, DAX
+- I'm preparing Olist order and marketing funnel data in Python and organizing it into raw, staging and core tables in PostgreSQL. I'm building a Power BI report to explore orders and customer activity.
+- [View project](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence)
 
-### 3. CarbonTrack – Personal Carbon Footprint Tracker
-- **Technologies:** Cloud Computing, MongoDB, Web Technologies
-- Developed a cloud-based application to track personal carbon emissions and provide eco-friendly recommendations.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker)
+### 2. Blinkit Sales Analytics Dashboard
 
-### 4. FinTrack – Personal Finance Tracker
-- **Technologies:** HTML5,CSS3,Javascript(ES6+),Exchange Rate API
-- A personal finance tracking project designed to help users manage and monitor their finances.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker)
+- **Technologies** — Power BI, DAX, Power Query, Excel
+- I analyzed **8,523 records from 10 outlets**. Supermarket Type 1 recorded over five times the total sales of grocery stores, while their average sales per item differed by less than 1%.
+- [View project](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI) · [Read the walkthrough](https://abhinayakuchi-portfolio.netlify.app/blog/blinkit-dashboard.html)
 
-### 5. Smart Waste Classification
-- **Technologies:** Python, MobileNet, Deep Learning
-- Developed an image classification model to identify waste categories and support smart waste management.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/smart-waste-classifier)
+### 3. Student Performance Analytics Dashboard
 
-### 6. PlaceTrack – Student Placement Dashboard
-- **Technologies:** Html,CSS,Javascript
-- A placement tracking dashboard designed to organize and monitor student placement activities.
-- **Repository:** [View Project](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard)
+- **Technologies** — MongoDB, PyMongo, Python, pandas, Power BI
+- I queried student records with PyMongo and prepared them in pandas. The report lets readers filter by course and city, then drill through to the records behind each result.
+- [View project](https://github.com/abhinayakuchi-source/Student-Performance-Analytics-DashBoard)
+
+### 4. MediTrack – Intelligent Medicine Reminder & Tracking System
+
+- **Technologies** — React, Node.js, Express.js, MongoDB Atlas, JWT, Swagger, Render
+- For my **She Builds capstone**, I built a dashboard for family schedules, reminders, completion history and stock levels. I added JWT authentication and documented the REST API in Swagger. Please use fictional data in the educational demo.
+- [View project](https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone) · [Educational demo](https://meditrack-mern-capstone.onrender.com/login) · [Swagger API docs](https://meditrack-mern-capstone.onrender.com/api-docs/)
+
+### 5. CarbonTrack – Personal Carbon Footprint Tracker
+
+- **Technologies** — JavaScript, Chart.js, MongoDB Atlas
+- I built a dashboard that estimates emissions from travel, electricity, fuel and daily activities. Users can compare categories and track progress toward monthly goals.
+- [View project](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) · [Live demo](https://carbontrack-platform.netlify.app/)
+
+### 6. TaskFlow – Task Management System
+
+- **Technologies** — Node.js, Express.js, MongoDB, Postman
+- I built a searchable task manager with due dates, priority filters and sorting. I tested the REST API with Postman.
+- [View project](https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System) · [Live demo](https://taskflow-task-management-system.netlify.app/)
+
+### 7. FinTrack – Personal Finance Tracker
+
+- **Technologies** — HTML5, CSS3, JavaScript (ES6+), Exchange Rate API
+- I built a finance dashboard for recording income and expenses, comparing spending by category, converting currencies and exporting transactions to CSV.
+- [View project](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) · [Live demo](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
+
+### 8. SmartCart – React E-Commerce Store
+
+- **Technologies** — React, JavaScript, Fake Store API
+- I built a storefront with product search, category filters, a wishlist and a shopping cart. The demo uses the name **Kartly**.
+- [View project](https://github.com/abhinayakuchi-source/SmartCart-React-Ecommerce) · [Live demo](https://smartcart-store.netlify.app/)
+
+### 9. Smart Waste Classification
+
+- **Technologies** — Python, MobileNet, Deep Learning
+- I used MobileNet to classify images of cardboard, glass, metal, paper, plastic and trash. The model achieved **87.52% validation accuracy**.
+- [View project](https://github.com/abhinayakuchi-source/smart-waste-classifier)
+
+### 10. PlaceTrack – Student Placement Dashboard
+
+- **Technologies** — React, JavaScript, Context API, React Router
+- I created a dashboard for tracking open jobs, submitted applications and upcoming interviews. It saves progress in the browser.
+- [View project](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) · [Live demo](https://abhinayakuchi-source.github.io/placetrack-student-placement-dashboard/)
+
+### 11. Personal Portfolio & Interactive Analytics Lab
+
+- **Technologies** — HTML, CSS, JavaScript, Netlify
+- I built a portfolio with project case studies and a hands-on analytics demo. Filter **96 synthetic retail records** by region and category, compare monthly sales and download the filtered data as a CSV.
+- [View project](https://github.com/abhinayakuchi-source/kuchi-abhinaya-portfolio) · [Try the lab](https://abhinayakuchi-portfolio.netlify.app/#lab)
 
 ---
 
@@ -245,131 +313,155 @@ My goal is to transform what I learn into practical projects and industry-ready 
 
 | Project | Domain | Overview |
 |---|---|---|
-| 🌱 PlantGuard AI | Artificial Intelligence & Deep Learning | An image classification system designed to identify tomato plant diseases using deep learning techniques and support early disease detection. |
-| ♻️ Smart Waste Classification | Artificial Intelligence & Computer Vision | A waste classification system using MobileNet to classify waste images into six categories, promoting smarter waste segregation. |
-| 🛒 Blinkit Sales Analytics | Data Analytics & Business Intelligence | An interactive Power BI dashboard that analyzes retail sales, product performance, outlet performance and business trends to generate actionable insights. |
-| 🎓 Student Performance Dashboard | Data Analytics & Business Intelligence | A Power BI dashboard designed to analyze student academic performance, subject-wise results and performance patterns to support data-driven decisions. |
-| 💰 FinTrack – Personal Finance Tracker | Web Development & FinTech | A personal finance management application that helps users track income, expenses, transactions, spending categories and financial summaries with interactive visualizations. |
-| 🌍 Personal Carbon Footprint Tracker | Cloud Computing & Sustainability | A cloud-based application that calculates personal carbon emissions from transportation, electricity, fuel and lifestyle activities while providing historical analytics and sustainability recommendations. |
-| 🚨 Disaster Relief Portal | Web Development | A web-based platform designed to support disaster relief activities through organized information and resource management. |
-| ⛽ Gas Bill Reminder | Full Stack Development | An application designed to manage gas bill reminders and help users track payment schedules. |
-| 🎓 Student Management System | Database Management & Application Development | A system for managing student information through CRUD operations and database interactions. |
-| 🐍 Snake Game | Game Development | An interactive game involving player movement, collision detection and score tracking. |
-| 🧮 Simple Calculator | Application Development | A utility application that performs basic arithmetic operations through an interactive user interface. |
+| 🛍️ Real-Time Retail & E-Commerce Intelligence Platform | Retail Analytics | Connects order and customer data to reporting tables for Power BI. **In progress.** |
+| 🛒 Blinkit Sales Analytics Dashboard | Business Intelligence | Compares sales, item counts and average ratings across outlet types and product categories. |
+| 🎓 Student Performance Analytics Dashboard | Education Analytics | Explores marks by course, city and individual student. |
+| 💊 MediTrack | Full Stack Development | Organizes recurring reminders and shows completion history for each family member. |
+| 🌍 CarbonTrack | Cloud Computing & Sustainability | Shows how estimated emissions change over time and suggests ways to reduce them. |
+| ✅ TaskFlow | Full Stack Development | Helps users prioritize tasks and find work by due date or status. |
+| 💰 FinTrack | Web Development & FinTech | Summarizes balances, transactions and spending by category. |
+| 🛍️ SmartCart | E-Commerce | Lets shoppers browse a sample catalog, save products and update their cart. |
+| ♻️ Smart Waste Classification | Computer Vision | Classifies waste images into six categories to support waste sorting. |
+| 🎓 PlaceTrack | Web Development | Keeps application status, interview dates and notifications together. |
+| 📊 Personal Portfolio & Interactive Analytics Lab | Interactive Data Visualization | Shows how filters affect sales, orders and average order value in a sample dataset. |
+| 🌱 PlantGuard AI | Deep Learning | Identifies signs of tomato plant disease in leaf images. |
+| 🚨 Disaster Relief Portal | Web Development | Organizes relief information and resources. |
+| ⛽ Gas Bill Reminder | Full Stack Development | Tracks payment schedules and gas bill reminders. |
+| 🎓 Student Management System | Database Management | Supports creating, reading, updating and deleting student records. |
+| 🐍 Snake Game | Game Development | Uses Pygame for keyboard controls, collision detection and scoring. |
+| 🧮 Simple Calculator | Python Programming | Performs four arithmetic operations and handles division by zero. |
+| 🏥 Healthcare Appointment & Patient Portal | Frontend Development | Uses HTML, CSS and Bootstrap to display registration forms, appointments and sample health records. |
+| 🏡 Cloud Land Record Management | Cloud Computing | Uses Node.js, MongoDB Atlas and blockchain to track changes in land ownership. |
+| 👥 React User API | React Development | Fetches user information from an API and displays it in a React interface. |
 
 ### 📈 Machine Learning Model Performance
 
-- **PlantGuard AI:** 99.83% prediction confidence on a test image.
-- **Smart Waste Classification:** 87.52% validation accuracy across six waste categories.
+- **PlantGuard AI** — 99.83% prediction confidence on one test image.
+- **Smart Waste Classification** — 87.52% validation accuracy across six waste categories.
 
-> Note: PlantGuard AI's prediction confidence is not the same as overall model accuracy.
+> The PlantGuard AI score describes one prediction. Measuring overall accuracy requires evaluating predictions across a labeled dataset.
+
 ---
 
 # 🧠 AREAS OF EXPERTISE
 
 ### 📊 DATA ANALYTICS
-`Data Cleaning` `EDA` `Data Visualization` `Statistical Analysis` `Business Analytics`
+
+`Data Cleaning` `EDA` `Data Visualization` `Statistical Analysis` `Business Analytics` `KPI Reporting`
 
 ### 🤖 MACHINE LEARNING
+
 `Classification` `Regression` `Predictive Modeling` `Feature Engineering` `Model Evaluation`
 
 ### 🧠 DEEP LEARNING
-`Neural Networks` `CNN` `Image Classification` `Computer Vision`
+
+`Neural Networks` `CNNs` `Image Classification` `Computer Vision`
 
 ### 💻 APPLICATION DEVELOPMENT
-`Python` `Flask` `Streamlit` `HTML` `CSS` `JavaScript` `Database Applications`
+
+`Python` `Flask` `Streamlit` `HTML` `CSS` `JavaScript` `React` `REST APIs` `Database Applications`
 
 ---
 
 # 💼 INTERNSHIPS & PROFESSIONAL DEVELOPMENT
 
+### 🚀 TEAM EVEREST
+
+**She Builds Program**
+
+- Built PlaceTrack, TaskFlow, FinTrack, SmartCart and MediTrack.
+- Connected React interfaces to REST APIs and worked with MongoDB.
+- Documented my capstone API in Swagger and deployed MediTrack on Render.
+
 ### 📊 THIRANEX
+
 **Data Cleaning & Visualization Internship**
 
-- Gained practical experience in data cleaning, preprocessing and data preparation.
-- Developed an understanding of data analysis and visualization techniques.
-- Improved my ability to identify data inconsistencies and transform raw data into meaningful insights.
+- Cleaned and prepared raw data for analysis.
+- Checked records for inconsistencies and used visualizations to explore patterns.
 
 ### 🐍 INTERNPE
+
 **Python Programming Internship**
 
-- Strengthened Python programming fundamentals through practical exercises.
-- Improved problem-solving and logical thinking skills.
-- Gained hands-on experience in developing Python-based programs and projects.
+- Practiced Python programming through small applications and exercises.
+- Implemented keyboard controls, collision detection and scoring in a Pygame Snake game.
 
 ### 🚀 SYNTECXHUB
+
 **Technical Internship**
 
-- Enhanced technical knowledge through practical learning activities.
-- Improved programming, analytical thinking and problem-solving abilities.
-- Gained exposure to software development practices and real-world technical applications.
+- Practiced programming and analytical problem solving through technical exercises.
+- Explored software development practices and their use in applications.
+
 ---
 
 # 🏆 CERTIFICATIONS & LEARNING
 
 | Certification / Course | Area |
 |---|---|
-| 🏅 NPTEL | Python for Data Science,Developing softskills and employibility,Introduction to IoT |
-| 🤖 IBM | Artificial Intelligence |
-| 🐍 Infosys Springboard | Python |
-| ✨ Generative AI | Generative AI |
-| 🤖 IBM | Machine Learning |
-| 📊 Coursera | Excel |
+| 🏅 NPTEL | Python for Data Science, Developing Soft Skills and Personality, Introduction to Internet of Things (Elite and Silver) |
+| 🤖 IBM | Artificial Intelligence, Machine Learning |
+| 🐍 Infosys Springboard | Python Programming |
+| ✨ Generative AI | Generative AI fundamentals |
+| 📊 Coursera | Introduction to Data Analysis using Microsoft Excel |
+| ☁️ Oracle University | Oracle Cloud Infrastructure Certified Foundations Associate |
+| 💼 TCS iON | Career Edge – Young Professional |
+| 📈 Tata | GenAI Powered Data Analytics Job Simulation |
 
 ---
 
 # 🚀 2026 — PROFESSIONAL DEVELOPMENT
 
-My focus for 2026 is to move beyond learning individual technologies and develop the ability to design, build, evaluate, and deploy practical data and AI solutions.
+My focus for 2026 is to design, build, evaluate and deploy projects in data analytics and AI.
 
 ### 01 — DATA & ANALYTICS
-- Strengthen advanced SQL and analytical problem-solving
-- Develop stronger skills in exploratory and statistical analysis
-- Create data-driven dashboards and business insights
+
+- Use CTEs and window functions to answer questions about orders and customers.
+- Explore distributions, missing values and outliers before building reports.
+- Create Power BI dashboards that explain changes in business metrics.
 
 ### 02 — ARTIFICIAL INTELLIGENCE
-- Deepen my understanding of Machine Learning algorithms
-- Build practical Deep Learning and Computer Vision solutions
-- Explore Generative AI, LLMs, and AI-powered applications
+
+- Compare machine learning algorithms and evaluate their predictions.
+- Build deep learning and computer vision projects.
+- Explore generative AI, large language models and retrieval-augmented generation.
 
 ### 03 — ENGINEERING & DEPLOYMENT
-- Improve software development and project architecture skills
-- Deploy applications and machine learning models
-- Learn production-oriented development and cloud fundamentals
+
+- Improve how I structure applications and document APIs.
+- Deploy web applications and machine learning models.
+- Learn cloud fundamentals and monitor deployed applications.
 
 ### 04 — PROBLEM SOLVING
-- Strengthen Data Structures & Algorithms
-- Improve coding consistency and technical problem-solving
-- Practice writing clean, efficient, and maintainable code
+
+- Strengthen my understanding of data structures and algorithms.
+- Practice consistently on [LeetCode](https://leetcode.com/u/Abhinaya980/) and [HackerRank](https://www.hackerrank.com/profile/abhinayakuchi).
+- Write clear, efficient and maintainable code.
 
 ### 05 — PROFESSIONAL GROWTH
-- Build production-quality projects for my portfolio
-- Contribute to Open Source
-- Gain practical industry experience
-- Continue developing a strong professional presence through GitHub and LinkedIn
+
+- Publish project walkthroughs and explain my technical decisions.
+- Contribute to open source.
+- Gain industry experience through internships.
+- Share my work on GitHub and LinkedIn.
 
 ### 🎯 2026 DIRECTION
 
 **Learn → Build → Analyze → Deploy → Improve → Contribute**
 
-My objective is to turn the knowledge I gain into **measurable skills, real-world projects, and industry-ready experience.**
+I want each project to show what I learned, how I tested it and what I would improve next.
 
 ---
 
 # 🌟 WHAT I'M BUILDING TOWARD
 
 <p align="center">
-
-📊 <b>DATA</b>
-<br>↓<br>
-🔎 <b>INSIGHTS</b>
-<br>↓<br>
-🤖 <b>INTELLIGENCE</b>
-<br>↓<br>
-🚀 <b>SOLUTIONS</b>
-<br>↓<br>
-🌍 <b>IMPACT</b>
-
+  📊 <b>DATA</b><br>↓<br>
+  🔎 <b>INSIGHTS</b><br>↓<br>
+  🤖 <b>INTELLIGENCE</b><br>↓<br>
+  🚀 <b>SOLUTIONS</b><br>↓<br>
+  🌍 <b>IMPACT</b>
 </p>
 
 > **Turning data into insights, ideas into solutions, and learning into impact.**
@@ -379,43 +471,48 @@ My objective is to turn the knowledge I gain into **measurable skills, real-worl
 ## 📊 GitHub Analysis
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinayakuchi-source&theme=tokyonight" alt="GitHub Profile Summary"/>
+  <a href="https://github.com/abhinayakuchi-source"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinayakuchi-source&amp;theme=tokyonight" alt="Abhinaya Kuchi's GitHub contribution summary" /></a>
 </p>
 
 # 🔥 GITHUB STREAK
 
 <p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=abhinayakuchi-source&theme=tokyonight&hide_border=true" width="80%" />
+  <a href="https://github.com/abhinayakuchi-source"><img src="https://github-readme-streak-stats-eight.vercel.app/?user=abhinayakuchi-source&amp;theme=tokyonight&amp;hide_border=true" width="80%" alt="Abhinaya Kuchi's GitHub contribution streak" /></a>
 </p>
 
 ---
 
-
 ## 📊 Project Portfolio
 
-| Project Name | Project Repository |
-|---|---|
-| Blinkit Sales Analytics Dashboard | [View Repo](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI) |
-| Student Performance Analysis Dashboard | [View Repo](https://github.com/abhinayakuchi-source/student-performance-PowerBI) |
-| CarbonTrack – Personal Carbon Footprint Tracker | [View Repo](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) |
-| FinTrack – Personal Finance Tracker | [View Repo](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) |
-| Smart Waste Classification | [View Repo](https://github.com/abhinayakuchi-source/smart-waste-classifier) |
-| PlaceTrack – Student Placement Dashboard | [View Repo](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) |
+| Project Name | Project Repository | Demo or Walkthrough |
+|---|---|---|
+| Real-Time Retail & E-Commerce Intelligence Platform | [View repo](https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence) | — |
+| Blinkit Sales Analytics Dashboard | [View repo](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI) | [Read the walkthrough](https://abhinayakuchi-portfolio.netlify.app/blog/blinkit-dashboard.html) |
+| Student Performance Analytics Dashboard | [View repo](https://github.com/abhinayakuchi-source/Student-Performance-Analytics-DashBoard) | — |
+| MediTrack – Intelligent Medicine Reminder & Tracking System | [View repo](https://github.com/abhinayakuchi-source/MediTrack-Intelligent-Medicine-Reminder-Tracking-System-capstone) | [Educational demo](https://meditrack-mern-capstone.onrender.com/login) |
+| CarbonTrack – Personal Carbon Footprint Tracker | [View repo](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker) | [Live demo](https://carbontrack-platform.netlify.app/) |
+| TaskFlow – Task Management System | [View repo](https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System) | [Live demo](https://taskflow-task-management-system.netlify.app/) |
+| FinTrack – Personal Finance Tracker | [View repo](https://github.com/abhinayakuchi-source/FinTrack-Personal-Finance-Tracker) | [Live demo](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/) |
+| SmartCart – React E-Commerce Store | [View repo](https://github.com/abhinayakuchi-source/SmartCart-React-Ecommerce) | [Live demo](https://smartcart-store.netlify.app/) |
+| Smart Waste Classification | [View repo](https://github.com/abhinayakuchi-source/smart-waste-classifier) | — |
+| PlaceTrack – Student Placement Dashboard | [View repo](https://github.com/abhinayakuchi-source/placetrack-student-placement-dashboard) | [Live demo](https://abhinayakuchi-source.github.io/placetrack-student-placement-dashboard/) |
+| Personal Portfolio & Interactive Analytics Lab | [View repo](https://github.com/abhinayakuchi-source/kuchi-abhinaya-portfolio) | [Try the lab](https://abhinayakuchi-portfolio.netlify.app/#lab) |
+| 🐍 Snake Game | [View repo](https://github.com/abhinayakuchi-source/Snake-Game-Project) | — |
+| 🧮 Simple Calculator | [View repo](https://github.com/abhinayakuchi-source/Calculator-Project) | — |
+| 🏥 Healthcare Appointment & Patient Portal | [View repo](https://github.com/abhinayakuchi-source/healthcare-portal) | — |
+| 🏡 Cloud Land Record Management | [View repo](https://github.com/abhinayakuchi-source/Blockchain-Cloud-Land-Record-Management) | — |
+| 👥 React User API | [View repo](https://github.com/abhinayakuchi-source/React-User-API) | — |
+
+[Explore my portfolio on Netlify](https://abhinayakuchi-portfolio.netlify.app/) · [Browse all my repositories](https://github.com/abhinayakuchi-source?tab=repositories)
 
 ---
 
 # 🤝 LET'S CONNECT
 
 <p align="center">
-
-  <a href="https://github.com/abhinayakuchi-source">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
+  <a href="https://abhinayakuchi-portfolio.netlify.app/"><img src="https://img.shields.io/badge/View_My_Portfolio-007C78?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="View my portfolio on Netlify" /></a>
+  <a href="https://github.com/abhinayakuchi-source"><img src="https://img.shields.io/badge/GitHub-Abhinaya%20Kuchi-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Abhinaya Kuchi on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/abhinaya-kuchi-b5823b337"><img src="https://img.shields.io/badge/LinkedIn-Abhinaya%20Kuchi-0A66C2?style=for-the-badge" alt="Abhinaya Kuchi on LinkedIn" /></a>
 </p>
 
 <p align="center">
