@@ -1,25 +1,61 @@
 
 # Hi, I'm Abhinaya Kuchi! 👋
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinayakuchi@gmail.com)
-
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=007C78&width=750&lines=B.Tech+Artificial+Intelligence+%26+Data+Science+Student;Aspiring+Data+Analyst;AI+%26+Machine+Learning+Enthusiast;Building+Data-Driven+Solutions)
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit_My_Portfolio-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-Explore_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinaya-kuchi-b5823b337)
+[![Email](https://img.shields.io/badge/EMAIL-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinayakuchi@gmail.com)
 
 > Curious by nature, driven by innovation, and focused on creating impact through data and technology.
 
 ## 👩‍💻 About Me
 
-I'm a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College. I enjoy exploring data, discovering meaningful insights, and building practical technology solutions.
+I'm a third-year B.Tech student specializing in Artificial Intelligence and Data Science at Prathyusha Engineering College. I enjoy exploring data, discovering meaningful insights and building practical technology solutions.
 
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
 - 📊 Interested in Data Analytics, Business Intelligence and Data Science.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
 - 💻 Working with Python, SQL, Power BI and web development technologies.
-- 📈 Enjoy creating interactive dashboards and data-driven applications.
-- 🌱 Continuously improving my technical and problem-solving skills through hands-on projects.
-- 🎯 Aspiring to build a career in Data Analytics and Data Science.
+- 📈 Enjoy building interactive dashboards and data-driven applications.
+- 🌱 Continuously improving my technical and problem-solving skills.
+- 🚀 Interested in developing solutions that address real-world challenges.
+
+## 🎯 My Career Goal
+
+My goal is to build a career as a Data Analyst and Data Scientist, using data analytics, business intelligence and machine learning to solve real-world problems.
+
+I aim to transform raw data into meaningful insights, develop intelligent solutions and contribute to data-driven decision-making in organizations.
+
+## ❤️ My Passion
+
+I'm passionate about exploring how data and technology can create meaningful change.
+
+- 📊 **Data Analytics:** Discovering patterns, analyzing information and transforming data into actionable insights.
+- 📈 **Data Visualization:** Creating interactive dashboards and communicating insights through visual storytelling.
+- 🤖 **Artificial Intelligence & Machine Learning:** Exploring intelligent systems and developing practical AI-powered solutions.
+- 💡 **Problem Solving:** Applying programming and analytical thinking to solve real-world challenges.
+- 🚀 **Continuous Learning:** Exploring emerging technologies and strengthening my technical skills through hands-on projects.
+
+## 🌟 My Professional Vision
+
+I aspire to become a skilled technology professional who combines analytical thinking, creativity and technical knowledge to build impactful solutions.
+
+My vision is to contribute to meaningful projects, learn from experienced professionals and continuously grow in the fields of Data Analytics, Data Science and Artificial Intelligence.
+
+## ⚡ Profile Highlights
+
+| Area | Focus |
+|---|---|
+| 🎓 Education | B.Tech – Artificial Intelligence & Data Science |
+| 🎯 Career Goal | Data Analyst / Data Scientist |
+| 📊 Core Interests | Data Analytics & Business Intelligence |
+| 🤖 Exploring | Artificial Intelligence & Machine Learning |
+| 💻 Primary Language | Python |
+| 📈 Visualization | Power BI |
+| 🗄️ Databases | SQL & MongoDB |
+| 🚀 Learning Approach | Hands-on projects and continuous learning |
 
 ## 📚 My Learning Journey
 
@@ -105,7 +141,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Developed an interactive dashboard to examine sales performance, product categories and outlet trends.
 - Identified business insights to support data-driven decision-making.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/Blinkit-Sales-Analytics-PowerBI)
 
 ### 3. Student Performance Analytics
 
@@ -115,18 +151,18 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Used MongoDB queries and Python-based data processing.
 - Created an interactive Power BI dashboard with KPI cards, filters and student details drill-through.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/SheBuilds-Student-Performance-Analytic)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/SheBuilds-Student-Performance-Analytic)
 
 ### 4. MediTrack – Healthcare Management System
 
 **Tech Stack:** React, Node.js, Express.js, MongoDB Atlas, JWT
 
 - Developed a healthcare management application as part of the She Builds capstone.
-- Implemented medicine management, reminder tracking and patient-oriented dashboard features.
+- Implemented medicine management, reminder tracking and dashboard features.
 - Built backend APIs and integrated database functionality.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/MediTrack-MERN-Capstone)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meditrack-mern-capstone.onrender.com/login)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/MediTrack-MERN-Capstone)
+[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meditrack-mern-capstone.onrender.com/login)
 
 ### 5. Personal Carbon Footprint Tracker
 
@@ -136,7 +172,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Included transport, electricity, fuel and food-related lifestyle categories.
 - Presented carbon footprint information through visual summaries and dashboards.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/cloud-based-Personal-Carbon-Footprint-Tracker)
 
 ### 6. TaskFlow – Task Management System
 
@@ -146,8 +182,8 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Created REST APIs to manage tasks and monitor task statistics.
 - Deployed the frontend and backend using Netlify and Render.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://taskflow-task-management-system.netlify.app/)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/TaskFlow-Task-Management-System)
+[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://taskflow-task-management-system.netlify.app/)
 
 ### 7. FinTrack – Personal Finance Tracker
 
@@ -157,7 +193,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Implemented browser-based local storage for transaction and theme preferences.
 - Designed a user-friendly interface for personal financial tracking.
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
+[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-source.github.io/FinTrack-Personal-Finance-Tracker/)
 
 ### 8. SmartCart – E-Commerce Application
 
@@ -167,7 +203,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Integrated external product data using an API.
 - Designed a clean interface for exploring products.
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://smartcart-store.netlify.app/)
+[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://smartcart-store.netlify.app/)
 
 ### 9. Smart Waste Classification
 
@@ -177,7 +213,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - Applied transfer learning using MobileNet.
 - Achieved approximately 87.52% validation accuracy.
 
-[![View Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/smart-waste-classifier)
+[![VIEW REPOSITORY](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source/smart-waste-classifier)
 
 ## 🧩 More Projects
 
@@ -243,35 +279,56 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Data
 - IBM SkillsBuild – Artificial Intelligence
 - Infosys Springboard – Python
 
+## 🌱 Currently Learning & Exploring
+
+- Advanced SQL and database management.
+- Power BI, DAX and business intelligence.
+- Python for Data Analytics and Machine Learning.
+- Artificial Intelligence and Machine Learning applications.
+- Data storytelling and dashboard design.
+- Problem-solving and coding practice.
+
+## 🤝 Open to Opportunities
+
+I'm interested in:
+
+- Data Analytics and Data Science internships.
+- AI/ML learning and project collaborations.
+- Open-source contributions.
+- Hackathons and technical events.
+- Networking with developers and data professionals.
+
+Feel free to connect with me for learning, collaboration and exciting opportunities.
+
 ## ✍️ Technical Writing & Learning
 
 I enjoy documenting my learning journey and sharing technical knowledge through articles and project documentation.
 
-[![Data Cleaning with Python](https://img.shields.io/badge/Data_Cleaning_with_Python-007C78?style=for-the-badge&logo=python&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/blog/data-cleaning-python.html)
+[![Data Cleaning with Python](https://img.shields.io/badge/DATA_CLEANING_WITH_PYTHON-007C78?style=for-the-badge&logo=python&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/blog/data-cleaning-python.html)
 
-[![SQL for Analytics](https://img.shields.io/badge/SQL_for_Analytics-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/blog/sql-for-analytics.html)
+[![SQL for Analytics](https://img.shields.io/badge/SQL_FOR_ANALYTICS-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/blog/sql-for-analytics.html)
 
-[![Understanding RAG](https://img.shields.io/badge/Understanding_RAG-7C3AED?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/blog/understanding-rag.html)
+[![Understanding RAG](https://img.shields.io/badge/UNDERSTANDING_RAG-7C3AED?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/blog/understanding-rag.html)
 
-[![MediTrack Capstone](https://img.shields.io/badge/MediTrack_Capstone-007C78?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/blog/meditrack-capstone.html)
+[![MediTrack Capstone](https://img.shields.io/badge/MEDITRACK_CAPSTONE-007C78?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/blog/meditrack-capstone.html)
 
 ## 🌐 Explore My Portfolio
 
-[![Explore My Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/)
+[![EXPLORE MY PORTFOLIO](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/)
 
-[![Explore Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/#projects)
+[![VIEW MY PROJECTS](https://img.shields.io/badge/VIEW_MY_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/#projects)
 
-[![Analytics Lab](https://img.shields.io/badge/ANALYTICS_LAB-7C3AED?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/#lab)
+[![ANALYTICS LAB](https://img.shields.io/badge/ANALYTICS_LAB-7C3AED?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/#lab)
 
-[![Read My Blogs](https://img.shields.io/badge/READ_MY_BLOGS-EA580C?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/#blog)
+[![READ MY BLOGS](https://img.shields.io/badge/READ_MY_BLOGS-EA580C?style=for-the-badge)](https://abhinayakuchi-portfolio.netlify.app/#blog)
 
 ## 👩‍💻 Explore My GitHub Profile
 
-[![Visit GitHub](https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
+[![VISIT MY GITHUB](https://img.shields.io/badge/VISIT_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
 
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE_REPOSITORIES-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source?tab=repositories)
+[![EXPLORE REPOSITORIES](https://img.shields.io/badge/EXPLORE_REPOSITORIES-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source?tab=repositories)
 
-[![Starred Projects](https://img.shields.io/badge/STARRED_PROJECTS-F0B429?style=for-the-badge&logo=github&logoColor=black)](https://github.com/abhinayakuchi-source?tab=stars)
+[![STARRED PROJECTS](https://img.shields.io/badge/STARRED_PROJECTS-F0B429?style=for-the-badge&logo=github&logoColor=black)](https://github.com/abhinayakuchi-source?tab=stars)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=abhinayakuchi-source&label=Profile%20Views&color=007C78&style=flat)
 
@@ -283,9 +340,9 @@ I enjoy documenting my learning journey and sharing technical knowledge through 
 
 ## 💻 Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-PRACTICE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhinaya980/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-PRACTICE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhinaya980/)
 
-[![HackerRank](https://img.shields.io/badge/HackerRank-PROFILE-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/abhinayakuchi)
+[![HackerRank](https://img.shields.io/badge/HACKERRANK-PROFILE-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/abhinayakuchi)
 
 ## 🤝 Connect With Me
 
@@ -293,7 +350,7 @@ I enjoy documenting my learning journey and sharing technical knowledge through 
 
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhinayakuchi-source)
 
-[![Email](https://img.shields.io/badge/GMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinayakuchi@gmail.com)
+[![Gmail](https://img.shields.io/badge/GMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinayakuchi@gmail.com)
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-007C78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abhinayakuchi-portfolio.netlify.app/)
 
