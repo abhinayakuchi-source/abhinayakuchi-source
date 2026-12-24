@@ -133,6 +133,9 @@ My vision is to contribute to meaningful projects, learn from experienced profes
 - Developing an analytics solution to explore retail and e-commerce data.
 - Working on business performance metrics, customer insights and interactive visualizations.
 
+<a href="https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-Real--Time_Retail_Analytics-2E86DE?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce Analytics Project">
+</a>
 ### 2. Blinkit Sales Analytics Dashboard
 
 **Tech Stack:** Power BI, Power Query, DAX, Excel
