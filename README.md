@@ -254,11 +254,6 @@ My vision is to contribute to meaningful projects, learn from experienced profes
 - Practiced Python programming and problem-solving through practical tasks.
 - Strengthened programming fundamentals through hands-on exercises.
 
-### Syntecxhub – Technical Internship
-
-- Gained exposure to technical concepts and hands-on project activities.
-- Worked on improving technical and development skills.
-
 ## 🎓 Education
 
 | Qualification | Institution | Duration |
