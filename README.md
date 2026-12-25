@@ -137,7 +137,6 @@ My vision is to contribute to meaningful projects, learn from experienced profes
   <a href="https://retail-ecommerce-intelligence.streamlit.app/" target="_blank">
     <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-OPEN_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Dashboard"/>
   </a>
-</p>
   <a href="https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence">
     <img src="https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github" />
   </a>
