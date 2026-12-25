@@ -137,6 +137,15 @@ My vision is to contribute to meaningful projects, learn from experienced profes
   <img src="https://img.shields.io/badge/VIEW_PROJECT-Real--Time_Retail_Analytics-2E86DE?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce Analytics Project">
 </a>
 
+<p align="center">
+  <a href="[Visit Dasboard](https://retail-ecommerce-intelligence.streamlit.app/)">
+    <img src="https://img.shields.io/badge/🚀_Live_Dashboard-Open_Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/abhinayakuchi-source/Real-Time-Retail-Ecommerce-Intelligence">
+    <img src="https://img.shields.io/badge/GitHub-View_Source_Code-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
 ### 2. Blinkit Sales Analytics Dashboard
 
 **Tech Stack:** Power BI, Power Query, DAX, Excel
